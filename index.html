@@ -1,26 +1,53 @@
 <!doctype html>
-<html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Arthis</title>
-  </head>
-  <body>
-    <!-- Header  -->
-    <header>
+<html lang="fr" data-theme="dracula">
 
-    </header>
-    
-    <!-- Main  -->
-    <main>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Tour d'Arthis</title>
+</head>
 
-    </main>
+<body>
+  <!-- Header  -->
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <img src="./src/assets/images/logo_minia.svg">
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="./jeu.html">Le jeu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="./index.html" class="btn btn-ghost text-xl">
+          <img src="./src/assets/images/logo_title.png" class="w-20">
+        </a>
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="./jeu.html">Le jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end">
+        <a class="btn" href="https://locklaicy.itch.io/la-tour-d-arthis">Jouer</a>
+      </div>
+    </div>
+  </header>
 
-    <!-- Footer  -->
-    <footer>
+  <!-- Main  -->
+  <main>
 
-    </footer>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+  </main>
+
+  <!-- Footer  -->
+  <footer>
+
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
