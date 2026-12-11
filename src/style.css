@@ -1,4 +1,8 @@
 @import "tailwindcss";
+@import "lucide-static/font/lucide.css";
+@theme {
+  --font-sans: "Metamorphous", sans-serif;
+}
 @plugin "daisyui" {
-  themes: dracula;
+  themes: cmyk --default, dracula --prefersdark;
 }
