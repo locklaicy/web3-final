@@ -14,8 +14,8 @@
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <div class="dropdown">
-          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
-            <img src="./src/assets/images/logo_minia.png">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden w-15 h-15">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li><a href="./jeu.html">Le jeu</a></li>
@@ -23,7 +23,7 @@
           </ul>
         </div>
         <a href="./index.html" class="btn btn-ghost text-xl">
-          <img src="./src/assets/images/logo_title.png" class="w-20">
+          <img src="./src/assets/images/titre.png" class="w-20">
         </a>
       </div>
       <div class="navbar-center hidden lg:flex">
@@ -84,36 +84,35 @@
     <!-- Hero -->
     <div class="hero min-h-screen" style="background-image: url(./src/assets/images/hero_bg.jpg);">
       <div class="hero-overlay"></div>
-      <div class="hero-content text-neutral-content text-center">
-        <div class="max-w-md">
-          <h1 class="mb-5 text-5xl font-bold">La Tour d'Arthis</h1>
+      <div class="hero-content text-neutral-content text-center flex flex-col">
+        <div class="max-w-xl">
+          <h1 id="hero-title" class="mb-5 text-6xl font-bold">La Tour d'Arthis</h1>
           <p class="mb-5">
             Parcourez les trois niveaux pour retrouver les objets magiques d'Arthis et l'aider à se libérer de sa tour.
           </p>
-          <a href="https://locklaicy.itch.io/la-tour-d-arthis" class="btn btn-primary">Découvrir le jeu</a>
+          <a href="https://locklaicy.itch.io/la-tour-d-arthis" class="btn btn-primary text-xl">Découvrir le jeu</a>
         </div>
-      </div>
-    </div>
-
-    <!-- Section Lancement -->
-    <section class="flex flex-col justify-center items-center gap-4 m-10">
+        <section class="flex flex-col justify-center items-center gap-4 m-10">
       <div class="aura p-1">
-        <div class=" card bg-base-100 p-5">
-          <span class="text-5xl">Lancement</span>
-        </div>
       </div>
       <div class="stats bg-base-100 border-base-300 border">
-        <div class="stat">
-          <div class="stat-title">Date de début</div>
-          <div class="stat-value">1er octobre 2026</div>
-        </div>
-      
         <div class="stat">
           <div class="stat-title">Date de sortie</div>
           <div class="stat-value">10 décembre 2026</div>
         </div>
+      
+        <div class="stat">
+          <div class="stat-title">Plateforme de sortie</div>
+          <div class="stat-value">Itch.io</div>
+        </div>
       </div>
     </section>
+      </div>
+      
+    </div>
+
+    <!-- Section Lancement -->
+    
   </main>
 
   <!-- Footer  -->

@@ -1,12 +1,5 @@
 import './style.css'
-import gsap from "gsap"
-import { ScrollTrigger } from "gsap/ScrollTrigger"
+import { gsapAnimations } from "./gsap.js"
 import '@fontsource/metamorphous';
 
-gsap.registerPlugin(ScrollTrigger)
-
-export function gsapAnimations() {
-
-  // Code GSAP ici 🔥
-
-}
+gsapAnimations()
