@@ -3,6 +3,7 @@
 @theme {
   --font-sans: "Metamorphous", sans-serif;
 }
+
 @plugin "daisyui" {
   themes: cmyk --default, dracula --prefersdark;
 }
