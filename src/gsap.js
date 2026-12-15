@@ -34,5 +34,17 @@ export function gsapAnimations() {
 
   // JEU
 
-  
+  // Carousel
+
+  gsap.to(".carousel", {
+  xPercent: -75, 
+  ease: "none", 
+  scrollTrigger: {
+    trigger: ".section",
+    start: "top top",
+    end: "+=3333", 
+    pin: true,
+    scrub: 1,
+  },
+});
 }

@@ -13,10 +13,12 @@
   },
   "dependencies": {
     "@fontsource/metamorphous": "^5.3.0",
+    "@google/model-viewer": "^4.4.0",
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",
     "lucide-static": "^1.90.0",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0"
   }
 }

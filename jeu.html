@@ -1,19 +1,27 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>>Le jeu</title>
-  </head>
-  <body>
-    <!-- Header  -->
-    <header>
-      <div class="navbar bg-base-100 shadow-sm">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>>Le jeu</title>
+</head>
+
+<body>
+  <!-- Header  -->
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <div class="dropdown">
           <div tabindex="0" role="button" class="btn btn-ghost lg:hidden w-15 h-15">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-menu preview-icon">
+              <path d="M4 5h16" />
+              <path d="M4 12h16" />
+              <path d="M4 19h16" />
+            </svg>
           </div>
           <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
             <li><a href="./jeu.html">Le jeu</a></li>
@@ -33,7 +41,7 @@
       <div class="navbar-end gap-4">
         <label class="swap swap-rotate">
           <!-- this hidden checkbox controls the state -->
-          <input type="checkbox" class="theme-controller" value="synthwave" />
+          <input type="checkbox" class="theme-controller" value="cmyk" />
 
           <!-- sun icon -->
           <svg class="swap-off h-10 w-10 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
@@ -76,15 +84,73 @@
       </div>
     </div>
 
-    </header>
-    
-    <!-- Main  -->
-    <main>
+  </header>
 
-    </main>
+  <!-- Main  -->
+  <main>
+    <div>
+      <div class="carousel carousel-center rounded-box max-h-75">
+        <div class="carousel-item">
+          <img class="max-h-75" src="./src/assets/images/screenshot-01.webp" alt="" />
+        </div>
+        <div class="carousel-item">
+          <img class="max-h-75" src="./src/assets/images/screenshot-03.webp" alt="" />
+        </div>
+        <div class="carousel-item">
+          <img class="max-h-75" src="./src/assets/images/screenshot-04.webp" alt="" />
+        </div>
+        <div class="carousel-item">
+          <img class="max-h-75" src="./src/assets/images/screenshot-05.webp" alt="" />
+        </div>
 
-    <!-- Footer  -->
-    <footer class="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
+        <!-- Concept et Univers -->
+      </div>
+    </div>
+    <div class="flex p-2">
+      <div class="flex w-full text-secondary-content ">
+        <div class="card max-w-1/2 bg-secondary rounded-box grid grow p-2 shadow-lg">
+          <div class="flex flex-col justify-items p-2 gap-4">
+            <h1 class="text-xl font-semibold">Concept</h1>
+            <p class="">Vous devez traverser les différents niveaux en récuppérant des objets cachés à l'intérieur pour
+              atteindre la fin du jeu.</p>
+          </div>
+
+        </div>
+        <div class="divider divider-horizontal"></div>
+        <div class="card max-w-1/2 bg-secondary rounded-box grid grow p-2 shadow-lg">
+          <div class="flex flex-col justify-items p-2 gap-4">
+            <h1 class="text-xl font-semibold">Univers</h1>
+            <p>Médiéval fantasy, l'univers vous place dans un village perdu teinté de mystère...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Parcours du joueur et controles -->
+    <section>
+      <div class="grid sm:grid-cols-[16rem_1fr]">
+        <aside>
+          <div>
+            <h1>Controles</h1>
+          </div>
+        </aside>
+        <div></div>
+      </div>
+    </section>
+
+    <!-- Personnage 3D -->
+    <div>
+      <!-- Use it like any other HTML element -->
+      <model-viewer alt="" src="./src/assets/artis_01.fbx" ar environment-image="shared-assets/environments/moon_1k.hdr"
+        poster="shared-assets/models/NeilArmstrong.webp" shadow-intensity="1" camera-controls
+        touch-action="pan-y"></model-viewer>
+    </div>
+
+
+  </main>
+
+  <!-- Footer  -->
+  <footer class="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
     <nav>
       <div class="grid grid-flow-col gap-4">
         <a href="https://x.com/locklaicy">
@@ -114,10 +180,13 @@
     </nav>
     <aside>
       <p>Projet étudiant réalisé par Théana L.</p>
-        <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
-        <p>Non affilié aux titulaires des droits.</p>
+      <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+      <p>Non affilié aux titulaires des droits.</p>
     </aside>
   </footer>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+
   <script type="module" src="/src/main.js"></script>
-  </body>
+</body>
+
 </html>
