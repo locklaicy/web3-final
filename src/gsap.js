@@ -40,7 +40,7 @@ export function gsapAnimations() {
   xPercent: -75, 
   ease: "none", 
   scrollTrigger: {
-    trigger: ".section",
+    trigger: "#carousel",
     start: "top top",
     end: "+=3333", 
     pin: true,
