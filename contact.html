@@ -1,14 +1,16 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>>La Tour d'Arthis</title>
-  </head>
-  <body>
-    <!-- Header  -->
-    <header>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>>La Tour d'Arthis</title>
+</head>
+
+<body>
+  <!-- Header  -->
+  <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <div class="dropdown">
@@ -83,49 +85,35 @@
     </div>
 
   </header>
-    
-    <!-- Main  -->
-    <main>
-<form class="flex justify-center">
-  <fieldset class="fieldset bg-base-200 rounded-box  p-4">
-    <legend class="fieldset-legend">Connexion</legend>
 
-    <label class="label" for="email">Courriel</label>
-    <input
-      id="email"
-      type="email"
-      class="input validator w-full"
-      placeholder="nom@exemple.com"
-      required
-    />
-    <p class="validator-hint">Entre une adresse courriel valide.</p>
+  <!-- Main  -->
+  <main>
+    <form id="formulaire-contact" class="flex flex-col justify-center gap-4 max-w-xl">
 
-    <label class="label mt-2" for="password">Mot de passe</label>
-    <input
-      id="password"
-      type="password"
-      class="input validator w-full"
-      placeholder="Mot de passe"
-      minlength="8"
-      required
-    />
-    <p class="validator-hint">Au moins 8 caractères.</p>
+      <label class="floating-label">
+        <span>Courriel</span>
+        <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+      </label>
 
-    <label class="label mt-3 cursor-pointer justify-start gap-2">
-      <input type="checkbox" class="checkbox checkbox-sm" />
-      <span>Se souvenir de moi</span>
-    </label>
+      <label class="floating-label">
+        <span>Sujet</span>
+        <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+      </label>
 
-    <button type="submit" class="btn btn-primary mt-4 w-full">
-      Se connecter
-    </button>
-  </fieldset>
-</form>
+      <label class="floating-label">
+        <span>Message</span>
+        <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+      </label>
 
-    </main>
+      <button type="submit" class="btn btn-primary">Envoyer</button>
 
-    <!-- Footer  -->
-    <footer class="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
+      <div id="retour-envoi" role="alert"></div>
+    </form>
+
+  </main>
+
+  <!-- Footer  -->
+  <footer class="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
     <nav>
       <div class="grid grid-flow-col gap-4">
         <a href="https://x.com/locklaicy">
@@ -159,6 +147,7 @@
       <p>Non affilié aux titulaires des droits.</p>
     </aside>
   </footer>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>
