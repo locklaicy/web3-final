@@ -94,7 +94,7 @@
       <img src="./src/assets/images/screenshot-03.webp" alt="" class="absolute inset-0 size-full object-cover">
       <div class="absolute inset-0 bg-base-200/30"></div>
       <div class="flex justify-center p-2">
-        <div class="flex justify-center w-full lg:w-2/3 text-secondary-content ">
+        <div id="card-hero" class="flex justify-center w-full lg:w-2/3 text-secondary-content ">
 
           <div class="card max-w-1/2 bg-secondary rounded-box grid grow p-2 shadow-lg">
             <div class="flex flex-col justify-items p-2 gap-4">
@@ -119,24 +119,78 @@
 
     <!-- Parcours du joueur et controles -->
 
-    <section>
-      <div class="grid sm:grid-cols-[16rem_1fr]">
-        <aside>
-          <div>
-            <h1>Controles</h1>
+    <section class="bg-base-500">
+      <div class="grid grid-cols-3">
+        <aside class="flex justify-center">
+          <div class="flex flex-col justify-center items-center p-10 gap-4">
+            <h1 class="text-xl">Controles</h1>
+            <div class="flex flex-col gap-2">
+              <div class="flex w-full justify-center">
+                <kbd class="kbd">W</kbd>
+              </div>
+              <div class="flex w-full justify-center gap-12">
+                <kbd class="kbd">A</kbd>
+                <kbd class="kbd">S</kbd>
+              </div>
+              <div class="flex w-full justify-center">
+                <kbd class="kbd">D</kbd>
+
+              </div>
+              <div>
+                <kbd class="kbd kbd-md">Espace</kbd>
+                <kbd class="kbd kbd-md">E</kbd>
+              </div>
+            </div>
           </div>
         </aside>
-        <div></div>
+        
+        <div class="flex flex-col p-10 gap-5 col-span-2 h-full">
+          <div class="flex justify-center">
+            <h1 class="text-3xl">Parcours</h1>
+          </div> 
+          <div id="groupeNiv" class="flex justify-center flex-col lg:flex-row lg:justify-end gap-4 text-accent-content">
+          <div id="niv1" class="card bg-accent w-96 shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title">Niveau 1</h2>
+              <p>Il faut retrouver une épée pour sortir du village. C'est le premier objet.</p>
+            </div>
+            <figure>
+              <img src="./src/assets/images/screenshot-01.webp" alt="" />
+            </figure>
+          </div>
+          <div id="niv2" class="card bg-accent w-96 shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title">Niveau 2</h2>
+              <p>Il faut retrouver un parchemin et le livrer à un renard, qui donne ensuite une clé pour déverouiller la porte. C'est le deuxième objet.</p>
+            </div>
+            <figure>
+              <img src="./src/assets/images/screenshot-02.webp" alt="" />
+            </figure>
+          </div>
+          <div id="niv3" class="card bg-accent w-96 shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title">Niveau 3</h2>
+              <p>Il faut récupérer une fiole cachée dans une boite puis grimper la tour, et rendre tous les objets récoltées à Arthis pour arriver à la fin du jeu.</p>
+            </div>
+            <figure>
+              <img src="./src/assets/images/screenshot-05.webp" alt="" />
+            </figure>
+          </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- Personnage 3D -->
-    <div>
-      <!-- Use it like any other HTML element -->
-      <model-viewer alt="" src="./src/assets/artis_01.fbx" ar environment-image="shared-assets/environments/moon_1k.hdr"
-        poster="shared-assets/models/NeilArmstrong.webp" shadow-intensity="1" camera-controls
+     <div class="flex w-full">
+      <div>
+        <h1>Arthis</h1>
+      </div>
+    <div class="bg-secondary h-lg">
+      <model-viewer class="h-[500px]" alt="" src="/models/artis-web.glb" ar shadow-intensity="1" camera-controls
         touch-action="pan-y"></model-viewer>
     </div>
+  </div>
 
 
   </main>
