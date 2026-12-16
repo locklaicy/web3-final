@@ -5,12 +5,12 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>>Le jeu</title>
+  <title>Le jeu</title>
 </head>
 
 <body>
   <!-- Header  -->
-  <header>
+   <header>
     <div class="navbar bg-base-100 shadow-sm">
       <div class="navbar-start">
         <div class="dropdown">
@@ -55,9 +55,12 @@
               d="M21.64,13a1,1,0,0,0-1.05-.14,8.05,8.05,0,0,1-3.37.73A8.15,8.15,0,0,1,9.08,5.49a8.59,8.59,0,0,1,.25-2A1,1,0,0,0,8,2.36,10.14,10.14,0,1,0,22,14.05,1,1,0,0,0,21.64,13Zm-9.5,6.69A8.14,8.14,0,0,1,7.08,5.22v.27A10.15,10.15,0,0,0,17.22,15.63a9.79,9.79,0,0,0,2.1-.22A8.11,8.11,0,0,1,12.14,19.73Z" />
           </svg>
         </label>
+        <audio id="musique" loop>
+  <source src="./src/assets/audio/bg-music.webm" type="audio/webm">
+</audio>
         <label class="swap">
           <!-- this hidden checkbox controls the state -->
-          <input type="checkbox" />
+          <input type="checkbox" id="music-controller"/>
 
           <!-- volume on icon -->
           <svg class="swap-on fill-current" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -83,7 +86,6 @@
         </label>
       </div>
     </div>
-
   </header>
 
   <!-- Main  -->
@@ -91,7 +93,7 @@
     <!-- Concept et Univers -->
 
     <section class="relative min-h-dvh grid place-items-center">
-      <img src="./src/assets/images/screenshot-03.webp" alt="" class="absolute inset-0 size-full object-cover">
+      <img src="./src/assets/images/screenshot-03.webp" alt="" class="absolute inset-0 size-full object-cover" loading="lazy" >
       <div class="absolute inset-0 bg-base-200/30"></div>
       <div class="flex justify-center p-2">
         <div id="card-hero" class="flex justify-center w-full lg:w-2/3 text-secondary-content ">
@@ -182,16 +184,15 @@
     </section>
 
     <!-- Personnage 3D -->
-     <div class="flex w-full">
-      <div>
-        <h1>Arthis</h1>
+    
+      <div class="flex justify-center p-5">
+        <h1 class="text-3xl">Arthis</h1>
       </div>
-    <div class="bg-secondary h-lg">
+    <div class="bg-secondary h-lg p-4 flex justify-center">
       <model-viewer class="h-[500px]" alt="" src="/models/artis-web.glb" ar shadow-intensity="1" camera-controls
         touch-action="pan-y"></model-viewer>
     </div>
-  </div>
-
+  
 
   </main>
 
